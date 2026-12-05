@@ -46,7 +46,6 @@
 * **Description:** Developed and presented a food recipe generation app built with **ChatGPT and LangChain**, as an NVIDIA AI Ambassador talk.
 * **Approach:** Used LangChain SequentialChains to generate meal ideas and calorie estimates from ingredients, and ingredient lists and step-by-step cooking instructions from a meal name.
 * **Insights:** Compared GPT-3.5-turbo, GPT-3.5-turbo-16k, and GPT-4; highlighted prompt design and **RAG** (context injection vs. fine-tuning) for reducing hallucination.
-* **Code:** [GitHub](https://github.com/CK-LLM-Study/AI_Chef_APP)
 
 **Deep Mask: AI-Based Unmanned Access Control System** | *Project Leader*
 * **Period:** *2020*
