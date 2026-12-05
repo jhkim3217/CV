@@ -9,7 +9,7 @@
 
 ### **PROFESSIONAL SUMMARY**
 
-Accomplished **Professor and CTO** with over 30 years of extensive experience in computer science education and software development. Currently serving as a Professor at Dong-Eui Institute of Technology mentoring students, overseeing technical strategy at DAI Solution Co., Ltd., and conducting AI research at KAIST Auto-ID Labs.
+Accomplished **Professor and CTO** with over 30 years of extensive experience in computer science education and software development. Currently serving as a Professor at Dong-Eui Institute of Technology mentoring students, overseeing technical strategy at D&I Solution Co., Ltd., and conducting AI research at KAIST Auto-ID Labs.
 
 Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier Instructor**, specializing in Edge AI, ML, and Deep Learning. Proven track record of leading award-winning AI projects, including the Minister of Science and ICT Award-winning "Deep Mask" system . Currently focused on applying **Machine Learning and Deep Learning-based Anomaly Detection** to achieve **Carbon Neutrality (ESG)** in port operations.
 
@@ -60,7 +60,7 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
 
 ### **PROFESSIONAL EXPERIENCE**
 
-**DAI Solution Co., Ltd.** | *Busan, South Korea*
+**D&I Solution Co., Ltd.** | *Busan, South Korea*
 **Chief Technology Officer (CTO)** | *Mar 2023 – Present* 
 * Overseeing company-wide technology roadmap and R&D strategy.
 * Leading the development of AI-driven solutions and digital transformation initiatives.
