@@ -60,7 +60,7 @@
 
 **Silla University** | *Busan, South Korea*
 **Industry Adjunct Professor, Department of Computer Education** | *Jul 2026 – Present*
-* Teach AI courses as an industry-affiliated faculty member, bringing hands-on AI development experience into the classroom.
+* Teach **"Deep Learning & Edge AI"** as an industry-affiliated faculty member, bringing hands-on AI development experience into the classroom.
 
 **D&I Solution Co., Ltd.** | *Busan, South Korea*
 **Chief Technology Officer (CTO)** | *Mar 2023 – Present*
