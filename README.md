@@ -28,29 +28,17 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
 
 ### **KEY PROJECTS & RESEARCH**
 
-**D&I Drawing AI: Multimodal Engineering Drawing Identity Verification & Part Number Management Solution** | *Project Leader, D&I Solution Co., Ltd.*
-* **Program:** 2026 Manufacturing AI Convergence Foundation Project (제조업 AI융합 기반 조성 사업), supported by **Busan Metropolitan City, the Ministry of Science and ICT (MSIT), and NIPA**
-* **Period:** *2026*
-* **Focus:** **Multimodal Search & Matching-based Drawing Identity Verification and Part Number Integration (Development & Field Demonstration)**
-* **Problem:** In manufacturing, the same physical part often carries different drawing numbers across customers ("one part, many drawings"), fragmenting inventory, purchasing, and ERP data and forcing reliance on manual inspection by skilled workers, where conventional OCR falls short.
-* **Solution:** Developed an AI solution that identifies identical parts regardless of drawing number and links inventory, purchasing, and ERP/BOM into a single view.
-    * **Multimodal AI Pipeline:** Layout detection with **YOLO DET / YOLO OBB** → dimension, tolerance, GD&T, and material extraction with a **Fine-Tuned VLM** → visual embedding (**DINOv2**) and cross-verification, difference analysis, and report generation with **Qwen2.5-VL** → Top-K candidate retrieval and 1:1 comparison.
-    * **Human-In-The-Loop (HITL) & Explainable AI:** Skilled workers review AI reports with evidence and make the final decision (approve / revise / hold); review results feed back into retraining.
-    * **Gold-Set Evaluation:** Built a fixed evaluation set capturing skilled workers' tacit knowledge to measure and continuously improve end-to-end performance.
-    * **On-Premise AI:** Drawings and analysis stay on in-house servers with no external cloud transfer, integrated with ERP and BOM to prevent duplicate registration and ordering.
-* **Results:** Detection mAP50 of **99.4% (YOLO11-L DET)** and **98.4% (YOLO11-L OBB)**; annotation reading accuracy of **96.5%** (Fine-Tuned VLM, gold crops); overall annotation reading accuracy improved from 87.0% to **91.5%** and field F1 from 90.4% to **95.3%** on the same evaluation set.
-* **Field Validation:** Demonstrated with two manufacturers (TAEWOONG, KADINEC) using real production drawings, and showcased live at an industry exhibition.
+**D&I Drawing AI: Multimodal Drawing Identity Verification & Part Number Management** | *Project Leader*
+* **Program:** 2026 Manufacturing AI Convergence Project (Busan City · MSIT · NIPA) | *2026*
+* **Description:** Developed an on-premise multimodal AI solution that identifies the same part across different drawing numbers and unifies part data across inventory, purchasing, and ERP/BOM.
+* **Approach:** YOLO11 (DET/OBB) layout detection → Fine-Tuned VLM for dimension, tolerance, and GD&T extraction → DINOv2 + Qwen2.5-VL for matching and cross-verification, with **Human-In-The-Loop** review and gold-set evaluation.
+* **Results:** Detection mAP50 **99.4%**; reading accuracy **87.0% → 91.5%**, field F1 **90.4% → 95.3%**; validated on real drawings with two manufacturers (TAEWOONG, KADINEC).
 
-**Busan Youth Policy AI Chatbot (부산청년정책 AI 챗봇)** | *Code for Busan · Civic Tech Project*
-* **Period:** *2023* (Completed)
-* **Focus:** **Generative AI (LLM) Chatbot for Public Policy Access**
-* **Description:** Developed an LLM-based AI chatbot that lets young citizens of Busan easily search for the youth support policies available to them using natural-language prompts, built with **Retrieval-Augmented Generation (RAG)** as a civic tech project of Code for Busan, a local community of Code for Korea.
-* **Key Features:**
-    * **Conversational Policy Search:** Retrieves relevant Busan youth support policies from natural-language questions via LLM prompts.
-    * **Evidence-Grounded Answers:** Provides the source policy information behind each answer to ensure reliability and reduce hallucination.
-    * **Direct Service Links:** Links users to the official policy and application services for each recommended policy.
-* **Tech Stack:** LLMs (OpenAI GPT, Anthropic Claude), Retrieval-Augmented Generation (RAG), LangChain.
-* **Recognition:** Presented at **Code for Korea 2023** (Seoul); listed as a completed civic tech project on [Code for Korea](https://codefor.kr/posts/1RtJJw3).
+**Busan Youth Policy AI Chatbot (부산청년정책 AI 챗봇)** | *Code for Busan · Civic Tech*
+* **Period:** *2023*
+* **Description:** Built a **RAG-based LLM chatbot** that lets Busan youth search support policies in natural language, with evidence-grounded answers and direct links to policy services.
+* **Tech Stack:** OpenAI GPT, Anthropic Claude, RAG, LangChain.
+* **Recognition:** Presented at **Code for Korea 2023** (Seoul). [Project page](https://codefor.kr/posts/1RtJJw3)
 
 **Deep Mask: AI-Based Unmanned Access Control System** | *Project Leader*
 * **Description:** Developed a contactless access control system utilizing AI to detect face mask usage and measure body temperature in real-time during the COVID-19 pandemic.
