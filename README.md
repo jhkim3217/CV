@@ -27,6 +27,19 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
 
 ### **KEY PROJECTS & RESEARCH**
 
+**D&I Drawing AI: Multimodal Engineering Drawing Identity Verification & Part Number Management Solution** | *D&I Solution Co., Ltd.*
+* **Program:** 2026 Manufacturing AI Convergence Foundation Project (제조업 AI융합 기반 조성 사업), supported by **Busan Metropolitan City, the Ministry of Science and ICT (MSIT), and NIPA**
+* **Period:** *2026*
+* **Focus:** **Multimodal Search & Matching-based Drawing Identity Verification and Part Number Integration (Development & Field Demonstration)**
+* **Problem:** In manufacturing, the same physical part often carries different drawing numbers across customers ("one part, many drawings"), fragmenting inventory, purchasing, and ERP data and forcing reliance on manual inspection by skilled workers, where conventional OCR falls short.
+* **Solution:** Developed an AI solution that identifies identical parts regardless of drawing number and links inventory, purchasing, and ERP/BOM into a single view.
+    * **Multimodal AI Pipeline:** Layout detection with **YOLO DET / YOLO OBB** → dimension, tolerance, GD&T, and material extraction with a **Fine-Tuned VLM** → visual embedding (**DINOv2**) and cross-verification, difference analysis, and report generation with **Qwen2.5-VL** → Top-K candidate retrieval and 1:1 comparison.
+    * **Human-In-The-Loop (HITL) & Explainable AI:** Skilled workers review AI reports with evidence and make the final decision (approve / revise / hold); review results feed back into retraining.
+    * **Gold-Set Evaluation:** Built a fixed evaluation set capturing skilled workers' tacit knowledge to measure and continuously improve end-to-end performance.
+    * **On-Premise AI:** Drawings and analysis stay on in-house servers with no external cloud transfer, integrated with ERP and BOM to prevent duplicate registration and ordering.
+* **Results:** Detection mAP50 of **99.4% (YOLO11-L DET)** and **98.4% (YOLO11-L OBB)**; annotation reading accuracy of **96.5%** (Fine-Tuned VLM, gold crops); overall annotation reading accuracy improved from 87.0% to **91.5%** and field F1 from 90.4% to **95.3%** on the same evaluation set.
+* **Field Validation:** Demonstrated with two manufacturers (TAEWOONG, KADINEC) using real production drawings, and showcased live at an industry exhibition.
+
 **Busan Youth Policy AI Chatbot (부산청년정책 AI 챗봇)** | *Code for Busan · Civic Tech Project*
 * **Period:** *2023* (Completed)
 * **Focus:** **Generative AI (LLM) Chatbot for Public Policy Access**
