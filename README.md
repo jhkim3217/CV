@@ -19,7 +19,7 @@
 
 * **AI & Deep Learning:** Anomaly Detection (XGBoost, Autoencoders, GANs), Computer Vision, Face Recognition, Thermal Imaging Analysis
 * **Multimodal & Vision AI:** Vision-Language Models (Qwen2.5-VL, VLM Fine-Tuning), Object Detection (YOLO11 DET / OBB), Visual Embeddings (DINOv2), Multimodal Search & Matching, Engineering Drawing Analysis
-* **LLM & Agentic AI:** LLM APIs (OpenAI GPT, Anthropic Claude), Prompt Engineering, Retrieval-Augmented Generation (RAG), Embeddings & Vector Search, AI Chatbots, Agentic Workflows (Tool Use, Model Context Protocol), LangChain
+* **LLM & Agentic AI:** LLM APIs (OpenAI GPT, Anthropic Claude), Prompt Engineering, Retrieval-Augmented Generation (RAG), Embeddings & Vector Search, AI Chatbots, Agentic Workflows (Tool Use, Model Context Protocol), LangChain, Streamlit
 * **Frameworks & Tools:** PyTorch, TensorFlow, NVIDIA TAO Toolkit, Jupyter
 * **Hardware & Edge AI:** NVIDIA Jetson (Nano, Xavier), NVIDIA DGX Systems, IoT Sensors (NodeMCU)
 * **Development:** Python, C++, Docker, Linux (Ubuntu)
@@ -36,9 +36,17 @@
 
 **Busan Youth Policy AI Chatbot (부산청년정책 AI 챗봇)** | *Code for Busan · Civic Tech*
 * **Period:** *2023*
-* **Description:** Built a **RAG-based LLM chatbot** that lets Busan youth search support policies in natural language, with evidence-grounded answers and direct links to policy services.
-* **Tech Stack:** OpenAI GPT, Anthropic Claude, RAG, LangChain
-* **Recognition:** Presented at **Code for Korea 2023** (Seoul) · [Project page](https://codefor.kr/posts/1RtJJw3)
+* **Description:** Built a ChatGPT-based **RAG chatbot** that answers questions about Busan youth support policies in natural language, grounding answers in public policy data and citing source web pages to reduce hallucination.
+* **Approach:** Scraped policy pages from the Busan Youth Portal → automated cleanup of unstructured tables into plain text with GPT-4 prompts → vector database knowledge base for semantic search → LangChain + Streamlit web app with preset and free-form prompt modes.
+* **Tech Stack:** OpenAI GPT-4 / GPT-3.5-turbo, LangChain, Embeddings & Vector Database, Streamlit, Python
+* **Recognition:** Presented at the **Code for Korea Civic Tech Conference** (Oct 27, 2023, Seoul) · [Project page](https://codefor.kr/posts/1RtJJw3)
+
+**AI Chef: LLM-Based Recipe Generation App** | *Speaker, Code for Busan 4th Meeting*
+* **Period:** *2023*
+* **Description:** Developed and presented a food recipe generation app built with **ChatGPT and LangChain**, as an NVIDIA AI Ambassador talk.
+* **Approach:** Used LangChain SequentialChains to generate meal ideas and calorie estimates from ingredients, and ingredient lists and step-by-step cooking instructions from a meal name.
+* **Insights:** Compared GPT-3.5-turbo, GPT-3.5-turbo-16k, and GPT-4; highlighted prompt design and **RAG** (context injection vs. fine-tuning) for reducing hallucination.
+* **Code:** [GitHub](https://github.com/CK-LLM-Study/AI_Chef_APP)
 
 **Deep Mask: AI-Based Unmanned Access Control System** | *Project Leader*
 * **Period:** *2020*
