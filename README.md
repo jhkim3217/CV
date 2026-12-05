@@ -11,7 +11,7 @@
 
 Accomplished **Professor and CTO** with over 30 years of extensive experience in computer science education and software development. Currently serving as a Professor at Dong-Eui Institute of Technology mentoring students and overseeing technical strategy at D&I Solution Co., Ltd.
 
-Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier Instructor**, specializing in Edge AI, ML, and Deep Learning. Proven track record of leading award-winning AI projects, including the Minister of Science and ICT Award-winning "Deep Mask" system . Currently focused on applying **Machine Learning and Deep Learning-based Anomaly Detection** to achieve **Carbon Neutrality (ESG)** in port operations.
+Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier Instructor**, specializing in Edge AI, ML, and Deep Learning. Proven track record of leading award-winning AI projects, including the Minister of Science and ICT Award-winning "Deep Mask" system .
 
 ---
 
