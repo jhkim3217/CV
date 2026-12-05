@@ -18,6 +18,7 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
 ### **TECHNICAL SKILLS**
 
 * **AI & Deep Learning:** Anomaly Detection (XGboost, AutoEncoders, GANs), Computer Vision, Object Detection, Face Recognition, Thermal Imaging Analysis.
+* **Multimodal & Vision AI:** Vision-Language Models (Qwen2.5-VL, VLM Fine-Tuning), Object Detection (YOLO11 DET / OBB), Visual Embeddings (DINOv2), Multimodal Search & Matching, Engineering Drawing Analysis.
 * **LLM & Agentic AI:** LLM API Integration (OpenAI GPT, Anthropic Claude), Prompt Engineering, Retrieval-Augmented Generation (RAG), Embeddings & Vector Search, AI Chatbot Development, Agentic Workflows (Tool Use / Function Calling, Model Context Protocol (MCP)), LLM Frameworks (LangChain).
 * **Frameworks & Tools:** PyTorch, TensorFlow, NVIDIA TAO Toolkit, Jupyter.
 * **Hardware & Edge AI:** NVIDIA Jetson Series (Nano, Xavier), NVIDIA DGX Systems, IoT Sensors (NodeMCU).
@@ -27,7 +28,7 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
 
 ### **KEY PROJECTS & RESEARCH**
 
-**D&I Drawing AI: Multimodal Engineering Drawing Identity Verification & Part Number Management Solution** | *D&I Solution Co., Ltd.*
+**D&I Drawing AI: Multimodal Engineering Drawing Identity Verification & Part Number Management Solution** | *Project Leader, D&I Solution Co., Ltd.*
 * **Program:** 2026 Manufacturing AI Convergence Foundation Project (제조업 AI융합 기반 조성 사업), supported by **Busan Metropolitan City, the Ministry of Science and ICT (MSIT), and NIPA**
 * **Period:** *2026*
 * **Focus:** **Multimodal Search & Matching-based Drawing Identity Verification and Part Number Integration (Development & Field Demonstration)**
