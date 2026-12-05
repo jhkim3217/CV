@@ -79,10 +79,6 @@
 * **Director, AI Convergence Center** (Mar 2021 – Mar 2023): Led the university's AI curriculum and industry partnerships.
 * **Director, University Mobile AI Center** (Mar 2011 – Dec 2021): Led mobile computing and AI research initiatives.
 
-**Game Rating and Administration Committee**
-**Member, Technical Deliberation Special Committee** | *Jan 2014 – Present*
-* Provide technical expertise for game rating and classification standards.
-
 ---
 
 ### **AI LEADERSHIP & TEACHING ACTIVITIES**
