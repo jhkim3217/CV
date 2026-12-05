@@ -88,11 +88,6 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
 * **Certification:** Certified instructor for "Fundamentals of Deep Learning" and "Getting Started with AI on Jetson Nano."
 * **Impact:** Delivering certified workshops to students and developers, bridging the gap between theoretical AI and practical edge computing deployment.
 
-**Ministry of Science and ICT (MSIT)**
-**Mentor, AI SW Maestro Training Course** | *2026 – Present*
-* Selected as a mentor for the government-led AI SW Maestro program.
-* Providing technical guidance and project mentoring to university students and early-stage founders (pre-entrepreneurs) to foster elite AI talent.
-
 **ICT Innovation Square (NIPA/Busan City)**
 **Technical Instructor** | *2021 – 2023* 
 * **AIoT Application Service Development:** Taught integration of AI with IoT devices (Jan 2023 – Aug 2023).
