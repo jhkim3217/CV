@@ -42,6 +42,7 @@
 * **Recognition:** Presented at the **Code for Korea Civic Tech Conference** (Oct 27, 2023, Seoul) · [Project page](https://codefor.kr/posts/1RtJJw3)
 
 **AI Chef: LLM-Based Recipe Generation App** | *Speaker, Code for Busan 4th Meeting*
+* **Period:** *2023*
 * **Description:** Developed and presented a food recipe generation app built with **ChatGPT and LangChain**, as an NVIDIA AI Ambassador talk.
 * **Approach:** Used LangChain SequentialChains to generate meal ideas and calorie estimates from ingredients, and ingredient lists and step-by-step cooking instructions from a meal name.
 * **Insights:** Compared GPT-3.5-turbo, GPT-3.5-turbo-16k, and GPT-4; highlighted prompt design and **RAG** (context injection vs. fine-tuning) for reducing hallucination.
