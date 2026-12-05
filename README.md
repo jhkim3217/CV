@@ -38,12 +38,6 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
 * **Tech Stack:** LLMs (OpenAI GPT, Anthropic Claude), Retrieval-Augmented Generation (RAG), LangChain.
 * **Recognition:** Presented at **Code for Korea 2023** (Seoul); listed as a completed civic tech project on [Code for Korea](https://codefor.kr/posts/1RtJJw3).
 
-**AI-Based Port Carbon Neutrality (ESG) Project** | *Project Leader*
-* **Period:** *Current*
-* **Focus:** **Carbon Neutrality & Anomaly Detection**
-* **Description:** Leading an on-site R&D project to implement **Machine Learning and Deep Learning-based Anomaly Detection** systems for port operations.
-* **Objective:** To optimize energy efficiency and reduce carbon emissions in port environments, directly contributing to ESG (Environmental, Social, and Governance) goals.
-
 **Deep Mask: AI-Based Unmanned Access Control System** | *Project Leader*
 * **Description:** Developed a contactless access control system utilizing AI to detect face mask usage and measure body temperature in real-time during the COVID-19 pandemic.
 * **Achievement:** Won the **Grand Prize (Minister of Science and ICT Award)** at the 8th K-Hackathon Challenge (Nov 2020) .
