@@ -107,8 +107,8 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
 
 * **Ph.D. in Computer Science** | Pusan National University (Mar 2002) 
     * *Thesis focus: Multimedia Stream Service Frameworks*
-* **M.S. in Computer Statistics** | Pusan National University (Aug 1990) 
-* **B.S. in Computational Statistics** | Pusan National University (Feb 1988) 
+* **M.S. in Computer Science & Statistics** | Pusan National University (Aug 1990) 
+* **B.S. in Computer Science & Statistics** | Pusan National University (Feb 1988) 
 
 ---
 
