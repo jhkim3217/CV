@@ -18,6 +18,7 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
 ### **TECHNICAL SKILLS**
 
 * **AI & Deep Learning:** Anomaly Detection (XGboost, AutoEncoders, GANs), Computer Vision, Object Detection, Face Recognition, Thermal Imaging Analysis.
+* **LLM & Agentic AI:** LLM API Integration (OpenAI GPT, Anthropic Claude), Prompt Engineering, Retrieval-Augmented Generation (RAG), Embeddings & Vector Search, AI Chatbot Development, Agentic Workflows (Tool Use / Function Calling, Model Context Protocol (MCP)), LLM Frameworks (LangChain).
 * **Frameworks & Tools:** PyTorch, TensorFlow, NVIDIA TAO Toolkit, Jupyter.
 * **Hardware & Edge AI:** NVIDIA Jetson Series (Nano, Xavier), NVIDIA DGX Systems, IoT Sensors (NodeMCU).
 * **Development:** Python, C++, Docker, Linux (Ubuntu).
@@ -25,6 +26,17 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
 ---
 
 ### **KEY PROJECTS & RESEARCH**
+
+**Busan Youth Policy AI Chatbot (부산청년정책 AI 챗봇)** | *Code for Busan · Civic Tech Project*
+* **Period:** *2023* (Completed)
+* **Focus:** **Generative AI (LLM) Chatbot for Public Policy Access**
+* **Description:** Developed an LLM-based AI chatbot that lets young citizens of Busan easily search for the youth support policies available to them using natural-language prompts, built with **Retrieval-Augmented Generation (RAG)** as a civic tech project of Code for Busan, a local community of Code for Korea.
+* **Key Features:**
+    * **Conversational Policy Search:** Retrieves relevant Busan youth support policies from natural-language questions via LLM prompts.
+    * **Evidence-Grounded Answers:** Provides the source policy information behind each answer to ensure reliability and reduce hallucination.
+    * **Direct Service Links:** Links users to the official policy and application services for each recommended policy.
+* **Tech Stack:** LLMs (OpenAI GPT, Anthropic Claude), Retrieval-Augmented Generation (RAG), LangChain.
+* **Recognition:** Presented at **Code for Korea 2023** (Seoul); listed as a completed civic tech project on [Code for Korea](https://codefor.kr/posts/1RtJJw3).
 
 **AI-Based Port Carbon Neutrality (ESG) Project** | *Project Leader*
 * **Period:** *Current*
