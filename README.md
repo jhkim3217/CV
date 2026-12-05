@@ -9,15 +9,16 @@
 
 ### **PROFESSIONAL SUMMARY**
 
-Accomplished **Professor and CTO** with over 30 years of extensive experience in computer science education and software development. Currently serving as a Professor at Dong-Eui Institute of Technology mentoring students, overseeing technical strategy at DAI Solution Co., Ltd., and conducting AI research at KAIST Auto-ID Labs.
+Accomplished **Professor and CTO** with over 30 years of extensive experience in computer science education and software development. Currently serving as a Professor at Dong-Eui Institute of Technology mentoring students and overseeing technical strategy at D&I Solution Co., Ltd.
 
-Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier Instructor**, specializing in Edge AI, ML, and Deep Learning. Proven track record of leading award-winning AI projects, including the Minister of Science and ICT Award-winning "Deep Mask" system . Currently focused on applying **Machine Learning and Deep Learning-based Anomaly Detection** to achieve **Carbon Neutrality (ESG)** in port operations.
+Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier Instructor**, specializing in Edge AI, ML, and Deep Learning. Proven track record of leading award-winning AI projects, including the Minister of Science and ICT Award-winning "Deep Mask" system .
 
 ---
 
 ### **TECHNICAL SKILLS**
 
 * **AI & Deep Learning:** Anomaly Detection (XGboost, AutoEncoders, GANs), Computer Vision, Object Detection, Face Recognition, Thermal Imaging Analysis.
+* **Multimodal & Vision AI:** Vision-Language Models (Qwen2.5-VL, VLM Fine-Tuning), Object Detection (YOLO11 DET / OBB), Visual Embeddings (DINOv2), Multimodal Search & Matching, Engineering Drawing Analysis.
 * **LLM & Agentic AI:** LLM API Integration (OpenAI GPT, Anthropic Claude), Prompt Engineering, Retrieval-Augmented Generation (RAG), Embeddings & Vector Search, AI Chatbot Development, Agentic Workflows (Tool Use / Function Calling, Model Context Protocol (MCP)), LLM Frameworks (LangChain).
 * **Frameworks & Tools:** PyTorch, TensorFlow, NVIDIA TAO Toolkit, Jupyter.
 * **Hardware & Edge AI:** NVIDIA Jetson Series (Nano, Xavier), NVIDIA DGX Systems, IoT Sensors (NodeMCU).
@@ -26,6 +27,19 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
 ---
 
 ### **KEY PROJECTS & RESEARCH**
+
+**D&I Drawing AI: Multimodal Engineering Drawing Identity Verification & Part Number Management Solution** | *Project Leader, D&I Solution Co., Ltd.*
+* **Program:** 2026 Manufacturing AI Convergence Foundation Project (제조업 AI융합 기반 조성 사업), supported by **Busan Metropolitan City, the Ministry of Science and ICT (MSIT), and NIPA**
+* **Period:** *2026*
+* **Focus:** **Multimodal Search & Matching-based Drawing Identity Verification and Part Number Integration (Development & Field Demonstration)**
+* **Problem:** In manufacturing, the same physical part often carries different drawing numbers across customers ("one part, many drawings"), fragmenting inventory, purchasing, and ERP data and forcing reliance on manual inspection by skilled workers, where conventional OCR falls short.
+* **Solution:** Developed an AI solution that identifies identical parts regardless of drawing number and links inventory, purchasing, and ERP/BOM into a single view.
+    * **Multimodal AI Pipeline:** Layout detection with **YOLO DET / YOLO OBB** → dimension, tolerance, GD&T, and material extraction with a **Fine-Tuned VLM** → visual embedding (**DINOv2**) and cross-verification, difference analysis, and report generation with **Qwen2.5-VL** → Top-K candidate retrieval and 1:1 comparison.
+    * **Human-In-The-Loop (HITL) & Explainable AI:** Skilled workers review AI reports with evidence and make the final decision (approve / revise / hold); review results feed back into retraining.
+    * **Gold-Set Evaluation:** Built a fixed evaluation set capturing skilled workers' tacit knowledge to measure and continuously improve end-to-end performance.
+    * **On-Premise AI:** Drawings and analysis stay on in-house servers with no external cloud transfer, integrated with ERP and BOM to prevent duplicate registration and ordering.
+* **Results:** Detection mAP50 of **99.4% (YOLO11-L DET)** and **98.4% (YOLO11-L OBB)**; annotation reading accuracy of **96.5%** (Fine-Tuned VLM, gold crops); overall annotation reading accuracy improved from 87.0% to **91.5%** and field F1 from 90.4% to **95.3%** on the same evaluation set.
+* **Field Validation:** Demonstrated with two manufacturers (TAEWOONG, KADINEC) using real production drawings, and showcased live at an industry exhibition.
 
 **Busan Youth Policy AI Chatbot (부산청년정책 AI 챗봇)** | *Code for Busan · Civic Tech Project*
 * **Period:** *2023* (Completed)
@@ -37,12 +51,6 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
     * **Direct Service Links:** Links users to the official policy and application services for each recommended policy.
 * **Tech Stack:** LLMs (OpenAI GPT, Anthropic Claude), Retrieval-Augmented Generation (RAG), LangChain.
 * **Recognition:** Presented at **Code for Korea 2023** (Seoul); listed as a completed civic tech project on [Code for Korea](https://codefor.kr/posts/1RtJJw3).
-
-**AI-Based Port Carbon Neutrality (ESG) Project** | *Project Leader*
-* **Period:** *Current*
-* **Focus:** **Carbon Neutrality & Anomaly Detection**
-* **Description:** Leading an on-site R&D project to implement **Machine Learning and Deep Learning-based Anomaly Detection** systems for port operations.
-* **Objective:** To optimize energy efficiency and reduce carbon emissions in port environments, directly contributing to ESG (Environmental, Social, and Governance) goals.
 
 **Deep Mask: AI-Based Unmanned Access Control System** | *Project Leader*
 * **Description:** Developed a contactless access control system utilizing AI to detect face mask usage and measure body temperature in real-time during the COVID-19 pandemic.
@@ -60,14 +68,10 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
 
 ### **PROFESSIONAL EXPERIENCE**
 
-**DAI Solution Co., Ltd.** | *Busan, South Korea*
+**D&I Solution Co., Ltd.** | *Busan, South Korea*
 **Chief Technology Officer (CTO)** | *Mar 2023 – Present* 
 * Overseeing company-wide technology roadmap and R&D strategy.
 * Leading the development of AI-driven solutions and digital transformation initiatives.
-
-**KAIST Auto-ID Labs, Busan Innovation Research Center**
-**Guest Researcher** | *Mar 2022 – Present* 
-* Conducting research on AI and IoT convergence technologies.
 
 **Dong-Eui Institute of Technology (DIT)** | *Busan, South Korea*
 **Professor (Professor Emeritus)** | *Mar 1991 – Mar Present* 
@@ -88,11 +92,6 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
 * **Certification:** Certified instructor for "Fundamentals of Deep Learning" and "Getting Started with AI on Jetson Nano."
 * **Impact:** Delivering certified workshops to students and developers, bridging the gap between theoretical AI and practical edge computing deployment.
 
-**Ministry of Science and ICT (MSIT)**
-**Mentor, AI SW Maestro Training Course** | *2026 – Present*
-* Selected as a mentor for the government-led AI SW Maestro program.
-* Providing technical guidance and project mentoring to university students and early-stage founders (pre-entrepreneurs) to foster elite AI talent.
-
 **ICT Innovation Square (NIPA/Busan City)**
 **Technical Instructor** | *2021 – 2023* 
 * **AIoT Application Service Development:** Taught integration of AI with IoT devices (Jan 2023 – Aug 2023).
@@ -112,8 +111,8 @@ Recognized as an **NVIDIA DLI University Ambassador** and a **2025 Silver Tier I
 
 * **Ph.D. in Computer Science** | Pusan National University (Mar 2002) 
     * *Thesis focus: Multimedia Stream Service Frameworks*
-* **M.S. in Computer Statistics** | Pusan National University (Aug 1990) 
-* **B.S. in Computational Statistics** | Pusan National University (Feb 1988) 
+* **M.S. in Computer Science & Statistics** | Pusan National University (Aug 1990) 
+* **B.S. in Computer Science & Statistics** | Pusan National University (Feb 1988) 
 
 ---
 
