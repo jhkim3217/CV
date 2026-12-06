@@ -41,6 +41,7 @@
 * **Approach:** **YOLOv8n** transfer learning on marine debris images (Coastal Big Data Platform, AI-Hub, self-collected; Roboflow labeling) → DJI Tello drone with OpenCV live streaming → Tkinter control GUI with GPS map → Telegram alerts to cleanup staff.
 * **Results:** Detection model with **94% mAP**; integrated drone, UI, and mobile alert system with a marine debris distribution map of the Busan coast.
 * **Recognition:** Presented at **Code for Busan 2024** (Nov 19, 2024)
+* **Link:** [Video](https://www.youtube.com/watch?v=S9nVSi_3YvI)
 
 **Busan Youth Policy AI Chatbot (부산청년정책 AI 챗봇)** | *Code for Busan · Civic Tech*
 * **Period:** *2023*
