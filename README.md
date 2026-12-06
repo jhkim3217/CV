@@ -37,9 +37,9 @@
 
 **AI Drone for Marine Debris Detection on the Busan Coast** | *Code for Busan · Civic Tech*
 * **Period:** *2024*
-* **Description:** Developed an AI drone system that detects marine debris in real time, identifies its type and count, and pinpoints its GPS location to support efficient cleanup, including hard-to-reach coastal areas.
-* **Approach:** Trained a **YOLOv8n** detector via transfer learning on marine debris images (Coastal Big Data Platform, AI-Hub, and self-collected; labeled and augmented with Roboflow) → deployed on a DJI Tello drone with OpenCV live streaming → Python Tkinter GUI for drone control and GPS map display → Telegram alerts sending location, map, and captured images to cleanup staff.
-* **Results:** Marine debris detection model with **94% mAP**; integrated drone, user interface, and mobile alert system, with a sample marine debris distribution map of the Busan coast.
+* **Description:** Developed an AI drone system that detects marine debris in real time, identifies its type and count, and reports its GPS location for efficient cleanup, including hard-to-reach coastal areas.
+* **Approach:** **YOLOv8n** transfer learning on marine debris images (Coastal Big Data Platform, AI-Hub, self-collected; Roboflow labeling) → DJI Tello drone with OpenCV live streaming → Tkinter control GUI with GPS map → Telegram alerts to cleanup staff.
+* **Results:** Detection model with **94% mAP**; integrated drone, UI, and mobile alert system with a marine debris distribution map of the Busan coast.
 * **Recognition:** Presented at **Code for Busan 2024** (Nov 19, 2024)
 
 **Busan Youth Policy AI Chatbot (부산청년정책 AI 챗봇)** | *Code for Busan · Civic Tech*
