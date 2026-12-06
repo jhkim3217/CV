@@ -86,6 +86,11 @@
 * Lead the company-wide technology roadmap and R&D strategy.
 * Direct the development of AI solutions and digital transformation initiatives.
 
+**Kyrgyz Korean College (KCC)** | *Bishkek, Kyrgyz Republic*
+**Visiting Professor** | *2023 – 2025*
+* Dispatched under the Ministry of Education's International Cooperation Leading University Program (국제협력선도대학 육성·지원사업).
+* Taught **AI Drone Programming** and **Deep Learning**.
+
 **Dong-Eui Institute of Technology (DIT)** | *Busan, South Korea*
 **Professor (Professor Emeritus)** | *Mar 1991 – Present*
 * **Director, AI Convergence Center** (Mar 2021 – Mar 2023): Led the university's AI curriculum and industry partnerships.
