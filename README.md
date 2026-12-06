@@ -33,6 +33,7 @@
 * **Description:** Developed an on-premise multimodal AI solution that identifies the same part across different drawing numbers and unifies part data across inventory, purchasing, and ERP/BOM.
 * **Approach:** YOLO11 (DET/OBB) layout detection → fine-tuned VLM for dimension, tolerance, and GD&T extraction → DINOv2 + Qwen2.5-VL for matching and cross-verification, with **Human-in-the-Loop** review and gold-set evaluation.
 * **Results:** Detection mAP50 of **99.4%**; reading accuracy improved from 87.0% to **91.5%** and field F1 from 90.4% to **95.3%**; validated on real drawings with two manufacturers (TAEWOONG, KADINEC).
+* **Link:** [Project Page](https://dnisolution.kr/sub/ax.php)
 
 **Busan Youth Policy AI Chatbot (부산청년정책 AI 챗봇)** | *Code for Busan · Civic Tech*
 * **Period:** *2023*
