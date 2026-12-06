@@ -52,6 +52,7 @@
 * **Period:** *2020*
 * **Description:** Developed a contactless access control system that uses AI to detect mask usage and measure body temperature in real time during the COVID-19 pandemic.
 * **Recognition:** **Grand Prize (Minister of Science and ICT Award)**, 8th K-Hackathon Challenge (Nov 2020)
+* **Link:** [Project Page](https://github.com/DIT-AI-Project-2021/DIT-IoT-Deep-Mask/tree/master)
 
 **Smart Urban Safety Systems**
 * **Busan Public Crime Prevention System (2013):** Researched a Big Data-based crime prevention system; received the **Prime Minister's Award**.
