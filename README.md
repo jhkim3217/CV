@@ -86,7 +86,7 @@
 * Lead the company-wide technology roadmap and R&D strategy.
 * Direct the development of AI solutions and digital transformation initiatives.
 
-**KCC** | *Bishkek, Kyrgyz Republic*
+**Kyrgyz Korean College (KCC)** | *Bishkek, Kyrgyz Republic*
 **Visiting Professor** | *2023 – 2025*
 * Dispatched under the Ministry of Education's International Cooperation Leading University Program (국제협력선도대학 육성·지원사업).
 * Taught **AI Drone Programming** and **Deep Learning**.
