@@ -40,7 +40,8 @@
 * **Description:** Built a ChatGPT-based **RAG chatbot** that answers questions about Busan youth support policies in natural language, grounding answers in public policy data and citing source web pages to reduce hallucination.
 * **Approach:** Scraped policy pages from the Busan Youth Portal → automated cleanup of unstructured tables into plain text with GPT-4 prompts → vector database knowledge base for semantic search → LangChain + Streamlit web app with preset and free-form prompt modes.
 * **Tech Stack:** OpenAI GPT-4 / GPT-3.5-turbo, LangChain, Embeddings & Vector Database, Streamlit, Python
-* **Recognition:** Presented at the **Code for Korea Civic Tech Conference** (Oct 27, 2023, Seoul) · [Project page](https://codefor.kr/posts/1RtJJw3)
+* **Recognition:** Presented at the **Code for Korea Civic Tech Conference** (Oct 27, 2023, Seoul) and the **6th Code for Busan** technical seminar (Nov 14, 2023, Busan)
+* **Link:** [Project Page](https://codefor.kr/posts/1RtJJw3) · [6th Code for Busan Talk](https://www.dxchallenge.co.kr/events/6th-code-for-busan)
 
 **AI Chef: LLM-Based Recipe Generation App** | *Speaker, Code for Busan 4th Meeting*
 * **Period:** *2023*
