@@ -57,7 +57,7 @@
 
 **Smart Urban Safety Systems**
 * **Busan Public Crime Prevention System (2013):** Researched a Big Data-based crime prevention system; received the **Prime Minister's Award**.
-* **Fire Prevention IoT Smart Hood (2015):** Developed an IoT-based smart hood for fire safety; won the **Gold Prize** at the 6th Busan Mobile App Competition (Sep 2015).
+* **Fire Prevention IoT Smart Hood (2015):** Developed an IoT-based smart hood for fire safety; won the **Gold Prize** at the 6th Busan Mobile App Competition hosted by the Busan IT Industry Promotion Agency (Sep 2015).
 
 **Motion Gesture Framework**
 * **Period:** *2012*
@@ -121,6 +121,6 @@
 
 * **2025 Silver Tier Instructor**, NVIDIA Deep Learning Institute (2025)
 * **Grand Prize (Minister of Science and ICT Award)**, 8th K-Hackathon Challenge (2020)
-* **Gold Prize**, 6th Busan Mobile App Competition (2015)
+* **Gold Prize**, 6th Busan Mobile App Competition, Busan IT Industry Promotion Agency (2015) – Fire Prevention IoT Smart Hood
 * **Prime Minister's Award**, Busan City Governance Research Committee (2013)
 * **Best Paper Award**, Korea Society of Computer Information (2012)
