@@ -18,7 +18,7 @@
 ### **TECHNICAL SKILLS**
 
 * **AI & Deep Learning:** Anomaly Detection (XGBoost, Autoencoders, GANs), Computer Vision, Face Recognition, Thermal Imaging Analysis
-* **Multimodal & Vision AI:** Vision-Language Models (Qwen2.5-VL, VLM Fine-Tuning), Object Detection (YOLO11 DET / OBB), Visual Embeddings (DINOv2), Multimodal Search & Matching, Engineering Drawing Analysis
+* **Multimodal & Vision AI:** Vision-Language Models (Qwen2.5-VL, VLM Fine-Tuning), Object Detection (YOLOv8, YOLO11 DET / OBB), Visual Embeddings (DINOv2), Multimodal Search & Matching, Engineering Drawing Analysis
 * **LLM & Agentic AI:** LLM APIs (OpenAI GPT, Anthropic Claude), Prompt Engineering, Retrieval-Augmented Generation (RAG), Embeddings & Vector Search, AI Chatbots, Agentic Workflows (Tool Use, Model Context Protocol), LangChain, Streamlit
 * **Frameworks & Tools:** PyTorch, TensorFlow, NVIDIA TAO Toolkit, Jupyter
 * **Hardware & Edge AI:** NVIDIA Jetson (Nano, Xavier), NVIDIA DGX Systems, IoT Sensors (NodeMCU)
@@ -34,6 +34,13 @@
 * **Approach:** YOLO11 (DET/OBB) layout detection → fine-tuned VLM for dimension, tolerance, and GD&T extraction → DINOv2 + Qwen2.5-VL for matching and cross-verification, with **Human-in-the-Loop** review and gold-set evaluation.
 * **Results:** Detection mAP50 of **99.4%**; reading accuracy improved from 87.0% to **91.5%** and field F1 from 90.4% to **95.3%**; validated on real drawings with two manufacturers (TAEWOONG, KADINEC).
 * **Link:** [Project Page](https://dnisolution.kr/sub/ax.php)
+
+**AI Drone for Marine Debris Detection on the Busan Coast** | *Code for Busan · Civic Tech*
+* **Period:** *2024*
+* **Description:** Developed an AI drone system that detects marine debris in real time, identifies its type and count, and pinpoints its GPS location to support efficient cleanup, including hard-to-reach coastal areas.
+* **Approach:** Trained a **YOLOv8n** detector via transfer learning on marine debris images (Coastal Big Data Platform, AI-Hub, and self-collected; labeled and augmented with Roboflow) → deployed on a DJI Tello drone with OpenCV live streaming → Python Tkinter GUI for drone control and GPS map display → Telegram alerts sending location, map, and captured images to cleanup staff.
+* **Results:** Marine debris detection model with **94% mAP**; integrated drone, user interface, and mobile alert system, with a sample marine debris distribution map of the Busan coast.
+* **Recognition:** Presented at **Code for Busan 2024** (Nov 19, 2024)
 
 **Busan Youth Policy AI Chatbot (부산청년정책 AI 챗봇)** | *Code for Busan · Civic Tech*
 * **Period:** *2023*
