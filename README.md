@@ -11,7 +11,7 @@
 
 **Professor and CTO** with over 30 years of experience in computer science education and software development. Professor at Dong-Eui Institute of Technology, Industry Adjunct Professor of AI at Silla University, and CTO of D&I Solution Co., Ltd., leading technology strategy and AI solution development.
 
-**NVIDIA DLI University Ambassador** and **2025 Silver Tier Instructor**, specializing in Edge AI, Machine Learning, and Deep Learning. Track record of leading award-winning AI projects, including the "Deep Mask" system (Minister of Science and ICT Award). Currently focused on **multimodal AI and LLM-based applications** for manufacturing and public services.
+**NVIDIA DLI University Ambassador** and **2025 Silver Tier Instructor**, specializing in Edge AI, Machine Learning, and Deep Learning. Track record of leading award-winning AI projects, including the "Deep Mask" system (Minister of Science and ICT Award). Currently focused on **multimodal AI and Agentic AI-based applications** for manufacturing and public services.
 
 ---
 
