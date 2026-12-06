@@ -63,6 +63,7 @@
 * **Period:** *2012*
 * **Description:** Designed and implemented a motion gesture framework using smartphone accelerometer sensors.
 * **Recognition:** **Best Paper Award**, Korea Society of Computer Information (2012)
+* **Link:** [Paper](https://koreascience.kr/article/CFKO201202135240542.view) (Proc. Korean Society of Computer Information Conference, Jul 2012, pp. 305–308)
 
 ---
 
