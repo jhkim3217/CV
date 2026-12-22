@@ -124,7 +124,7 @@
 ### **EDUCATION**
 
 * **Ph.D. in Computer Science** | Pusan National University | *Mar 2002*
-    * *Thesis focus: Multimedia Stream Service Frameworks*
+    * *Thesis focus: Design and Implementation of Multimedia Stream Service Frameworks*
 * **M.S. in Computer Science & Statistics** | Pusan National University | *Aug 1990*
 * **B.S. in Computer Science & Statistics** | Pusan National University | *Feb 1988*
 
