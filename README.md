@@ -92,7 +92,7 @@
 * Taught **AI Drone Programming** and **Deep Learning**.
 
 **Dong-Eui Institute of Technology (DIT)** | *Busan, South Korea*
-**Professor (Professor Emeritus)** | *Mar 1991 – Present*
+**Professor** | *Mar 1991 – Present*
 * **Director, AI Convergence Center** (Mar 2021 – Mar 2023): Led the university's AI curriculum and industry partnerships.
 * **Director, University Mobile AI Center** (Mar 2011 – Dec 2021): Led mobile computing and AI research initiatives.
 
